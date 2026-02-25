@@ -272,6 +272,24 @@ input:focus {
   color: var(--accent);
 }
 
+/* ---- Footer ---- */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+
+footer a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: var(--accent-hover);
+}
+
 /* ---- Status Toast ---- */
 .status {
   position: fixed;
